@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tester Smart Watch Pro — Dissected</title>
+<meta name="description" content="Scroll to dissect the Tester Smart Watch Pro, layer by layer. Specs, finishes and pricing." />
+<link rel="preconnect" href="https://api.fontshare.com" />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="pdp-scroll">
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+  <div class="loader-brand">TESTER<em>·</em>PRO</div>
+  <div class="loader-track"><div id="loader-bar"></div></div>
+  <div id="loader-percent">0%</div>
+  <div class="loader-hint">Preparing dissection</div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header class="nav site-header" id="nav">
+  <a href="index.html" class="nav__brand">
+    <span class="nav__mark" aria-hidden="true"></span>
+    <span>TESTER<em>·</em>PRO</span>
+  </a>
+  <nav class="nav__links">
+    <a href="index.html#features">Features</a>
+    <a href="index.html#dissection">Dissection</a>
+    <a href="index.html#products">Products</a>
+  </nav>
+  <a href="index.html" class="nav__cta">← Back to home</a>
+</header>
+
+<!-- ===== HERO (standalone) ===== -->
+<section class="hero-standalone" id="hero">
+  <div class="hero-inner align-left">
+    <span class="section-label hs-eyebrow">Series 01 / Dissection</span>
+    <h1 class="hero-heading">
+      <span class="line"><span class="word">Tester</span></span>
+      <span class="line"><span class="word">Smart Watch</span></span>
+      <span class="line"><span class="word accent">Pro</span></span>
+    </h1>
+    <p class="hero-tagline hs-tagline">Scroll to take it apart. 142 components, one continuous motion — from sapphire glass to silicon core.</p>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll to dissect</span>
+    <span class="hero-scroll-arrow">↓</span>
+  </div>
+</section>
+
+<!-- ===== FIXED CANVAS (dissection render target) ===== -->
+<div class="canvas-wrap">
+  <canvas id="canvas"></canvas>
+</div>
+
+<!-- ===== FIXED DARK OVERLAY ===== -->
+<div id="dark-overlay" aria-hidden="true"></div>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee-wrap" data-scroll-speed="-22" aria-hidden="true">
+  <div class="marquee-text">EXPLODED VIEW — TITANIUM — SAPPHIRE — BIOSENSE — SILICON CORE — EXPLODED VIEW — TITANIUM — SAPPHIRE — BIOSENSE — SILICON CORE —</div>
+</div>
+
+<!-- ===== SCROLL CONTAINER ===== -->
+<div id="scroll-container">
+
+  <!-- 001 Sapphire crystal -->
+  <section class="scroll-section section-content align-left"
+           data-enter="14" data-leave="28" data-animation="slide-left">
+    <div class="section-inner">
+      <span class="section-label">001 / Outer shell</span>
+      <h2 class="section-heading">Sapphire crystal</h2>
+      <p class="section-body">2.5D sapphire over a grade-5 titanium case. The first layer to lift away — scratch-proof, 100m sealed.</p>
+    </div>
+  </section>
+
+  <!-- 002 BioSense array -->
+  <section class="scroll-section section-content align-right"
+           data-enter="30" data-leave="44" data-animation="slide-right">
+    <div class="section-inner">
+      <span class="section-label">002 / Sensing</span>
+      <h2 class="section-heading">BioSense optical array</h2>
+      <p class="section-body">A 14-channel optical stack reading SpO₂, ECG and skin temperature continuously, beneath the display.</p>
+    </div>
+  </section>
+
+  <!-- 003 Display + neural -->
+  <section class="scroll-section section-content align-left"
+           data-enter="46" data-leave="58" data-animation="clip-reveal">
+    <div class="section-inner">
+      <span class="section-label">003 / Compute</span>
+      <h2 class="section-heading">Neural coprocessor</h2>
+      <p class="section-body">An LTPO AMOLED bonded to a 6 TOPS neural core. Health AI and gestures resolve on-wrist — nothing leaves the device.</p>
+    </div>
+  </section>
+
+  <!-- 004 Battery -->
+  <section class="scroll-section section-content align-right"
+           data-enter="60" data-leave="70" data-animation="scale-up">
+    <div class="section-inner">
+      <span class="section-label">004 / Power</span>
+      <h2 class="section-heading">Silicon-anode cell</h2>
+      <p class="section-body">The core. A 0.9mm silicon-anode battery delivering 14 days on a single charge.</p>
+    </div>
+  </section>
+
+  <!-- 005 Stats (dark overlay) -->
+  <section class="scroll-section section-stats"
+           data-enter="72" data-leave="84" data-animation="stagger-up"
+           data-overlay="true">
+    <div class="stats-grid">
+      <div class="stat">
+        <span class="stat__num stat-number" data-count="9.8" data-dec="1">0</span><span class="stat__unit">mm</span>
+        <span class="stat__label">Total thickness</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num stat-number" data-count="14" data-dec="0">0</span><span class="stat__unit">days</span>
+        <span class="stat__label">Battery life</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num stat-number" data-count="142" data-dec="0">0</span><span class="stat__unit">parts</span>
+        <span class="stat__label">Precision components</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num stat-number" data-count="100" data-dec="0">0</span><span class="stat__unit">m</span>
+        <span class="stat__label">Water resistance</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 006 Configure + reserve (persists) -->
+  <section class="scroll-section section-reserve align-left"
+           data-enter="88" data-leave="100" data-animation="fade-up"
+           data-persist="true">
+    <div class="section-inner reserve-card">
+      <span class="section-label">005 / Reserve</span>
+      <h2 class="section-heading">Configure yours</h2>
+      <div class="pdp-price">$599 <small>or $49/mo for 12 months</small></div>
+
+      <div class="pdp-finishes" role="group" aria-label="Choose a finish">
+        <button class="swatch sw-titanium is-active" data-name="Natural Titanium" aria-label="Natural Titanium"></button>
+        <button class="swatch sw-graphite" data-name="Graphite" aria-label="Graphite"></button>
+        <button class="swatch sw-midnight" data-name="Midnight" aria-label="Midnight"></button>
+        <button class="swatch sw-cyan" data-name="Cyan Edition" aria-label="Cyan Edition"></button>
+      </div>
+      <p class="finish-line">Finish: <strong id="finishName">Natural Titanium</strong></p>
+
+      <div class="pdp-actions">
+        <button class="btn btn--glow btn--lg" id="reserveBtn">Reserve now <span aria-hidden="true">→</span></button>
+        <a href="index.html#dissection" class="btn btn--ghost btn--lg">Watch full video</a>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /scroll-container -->
+
+<!-- ===== SPEC FOOTER STRIP ===== -->
+<section class="specs">
+  <h2>Technical specification</h2>
+  <div class="spec-grid">
+    <dl class="spec"><dt>Case</dt><dd>Grade-5 <span>Titanium</span></dd></dl>
+    <dl class="spec"><dt>Display</dt><dd>1.9" LTPO <span>AMOLED</span></dd></dl>
+    <dl class="spec"><dt>Crystal</dt><dd>2.5D <span>Sapphire</span></dd></dl>
+    <dl class="spec"><dt>Battery</dt><dd><span>14</span> days</dd></dl>
+    <dl class="spec"><dt>Processor</dt><dd>Neural <span>6 TOPS</span></dd></dl>
+    <dl class="spec"><dt>Water rating</dt><dd><span>100</span> m</dd></dl>
+    <dl class="spec"><dt>Sensors</dt><dd>14-ch <span>BioSense</span></dd></dl>
+    <dl class="spec"><dt>Thickness</dt><dd><span>9.8</span> mm</dd></dl>
+    <dl class="spec"><dt>Weight</dt><dd><span>32</span> g</dd></dl>
+  </div>
+  <p style="margin-top:3rem;"><a href="index.html#products" class="pdp-back">← Back to all products</a></p>
+</section>
+
+<footer class="footer">
+  <div class="footer__brand">TESTER<em>·</em>PRO</div>
+  <nav class="footer__social" aria-label="Social links">
+    <a href="#" aria-label="X / Twitter">X</a>
+    <a href="#" aria-label="Instagram">Instagram</a>
+    <a href="#" aria-label="YouTube">YouTube</a>
+    <a href="index.html">Home</a>
+  </nav>
+  <p class="footer__fine">© 2026 Tester Labs. Engineered in the dark.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="js/product.js"></script>
+</body>
+</html>

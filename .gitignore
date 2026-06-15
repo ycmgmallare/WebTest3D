@@ -1,0 +1,13 @@
+# Local Claude Code tooling / skills (not part of the website)
+.claude/
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
