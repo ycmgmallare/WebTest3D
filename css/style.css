@@ -410,15 +410,22 @@ body.pdp-scroll { background: #000; }
 .hero-standalone {
   position: relative; z-index: 5; min-height: 100svh; background: #000;
   display: flex; flex-direction: column; justify-content: center;
+  padding: 0 clamp(1.2rem, 6vw, 6rem); overflow: hidden;
 }
-.hero-inner { max-width: 50vw; }
+.hero-inner { max-width: min(900px, 92vw); }
+.hs-eyebrow {
+  display: inline-block; margin-bottom: 1.6rem;
+  font-size: 0.8rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--accent);
+  padding: 0.4rem 0.9rem; border: 1px solid var(--line); border-radius: 100px;
+  background: rgba(98,232,255,0.05);
+}
 .hero-heading {
   font-family: var(--font-display); font-weight: 600;
-  font-size: clamp(3rem, 10vw, 8.5rem); line-height: 0.92; letter-spacing: -0.02em; margin: 1.4rem 0;
+  font-size: clamp(2.5rem, 8.5vw, 8rem); line-height: 0.94; letter-spacing: -0.02em; margin: 0 0 1.8rem;
 }
 .hero-heading .line { display: block; overflow: hidden; }
-.hero-heading .word { display: inline-block; will-change: transform; }
-.hero-tagline { font-size: clamp(1.05rem, 2vw, 1.35rem); color: var(--muted); max-width: 44ch; }
+.hero-heading .word { display: inline-block; white-space: nowrap; will-change: transform; }
+.hero-tagline { font-size: clamp(1.05rem, 1.6vw, 1.3rem); color: var(--muted); max-width: 46ch; }
 .hero-scroll {
   position: absolute; bottom: 2.2rem; left: clamp(1.2rem,6vw,6rem); z-index: 6;
   display: flex; align-items: center; gap: 0.8rem;
@@ -518,8 +525,13 @@ body.no-scrub .marquee-wrap { display: none; }
 }
 @media (max-width: 720px) {
   #scroll-container { height: 540vh; }
+  /* Product hero stays left-aligned, just tighter + smaller */
+  .hero-standalone { padding-left: 1.4rem; padding-right: 1.4rem; }
   .hero-inner { max-width: 100%; }
+  .hero-heading { font-size: clamp(2.4rem, 13vw, 4.6rem); }
+  .hero-tagline { max-width: 100%; }
   .marquee-text { font-size: 20vw; }
+  /* Centering applies to scroll sections only (hero no longer uses .align-left) */
   .align-left, .align-right { justify-content: center; text-align: center; }
   .align-left .section-inner, .align-right .section-inner { max-width: 88vw; }
   /* readable backdrop behind side text on small screens */
@@ -529,4 +541,36 @@ body.no-scrub .marquee-wrap { display: none; }
   }
   .reserve-card { padding: 1.8rem; }
   .pdp-actions .btn { width: 100%; justify-content: center; }
+}
+
+/* ---------- Small phones (both pages) ---------- */
+@media (max-width: 480px) {
+  /* Landing hero */
+  .hero { padding-left: 1.4rem; padding-right: 1.4rem; }
+  .hero__title { font-size: clamp(2.6rem, 15vw, 4rem); }
+  .hero__tagline { font-size: 1rem; }
+  .hero__actions { gap: 0.7rem; }
+  .hero__actions .btn { width: 100%; justify-content: center; }
+
+  /* Product hero */
+  .hero-standalone { padding-left: 1.3rem; padding-right: 1.3rem; }
+  .hero-heading { font-size: clamp(2.3rem, 14vw, 3.6rem); }
+  .hs-eyebrow { font-size: 0.72rem; letter-spacing: 0.2em; }
+
+  /* Section rhythm + headings */
+  .features { padding: 4.5rem 0; }
+  .section-head__title { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .cta__title { font-size: clamp(2.2rem, 10vw, 3rem); }
+  .cta__lead, .section-head__lead { font-size: 1rem; }
+
+  /* Keep stats 2-up but tighter; spec strip already single-column */
+  .stats, .stats-grid { gap: 1.4rem 1.2rem; }
+  .stat__num { font-size: clamp(2.2rem, 11vw, 3rem); }
+
+  /* Dissection player play button smaller */
+  .player__play { width: 66px; height: 66px; }
+  .player__play svg { width: 24px; height: 24px; }
+
+  /* Footer social wraps cleanly */
+  .footer__social { gap: 1.1rem; flex-wrap: wrap; }
 }
